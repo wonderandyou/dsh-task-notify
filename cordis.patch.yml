@@ -1,0 +1,11 @@
+- insert:
+    - id: task-notify
+      name: dsh-task-notify
+      config:
+        enabled: true
+        notifyTurns: true
+        notifyJobs: false
+        onlyWhenUnfocused: true
+        minSeconds: 8
+        sound: true
+        clickFocus: true

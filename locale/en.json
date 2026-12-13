@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Task completion notifications",
+    "description": "Shows a Windows notification when a turn finishes or a background job settles; can limit reminders to unfocused windows and turns longer than a threshold.",
+    "detail": "docs/DETAIL.md"
+  }
+}

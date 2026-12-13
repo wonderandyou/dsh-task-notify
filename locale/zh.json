@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "任务完成通知",
+    "description": "一轮回复跑完、或后台作业结算时，弹出 Windows 系统通知；可只在窗口不在前台、且耗时达到阈值时提醒。",
+    "detail": "docs/DETAIL.md"
+  }
+}
